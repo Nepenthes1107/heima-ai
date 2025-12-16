@@ -37,6 +37,7 @@ public class ChatController {
         //gittest2
         //hotfixtest
         //mastertest
+        //hotfixtest2
         if (files == null || files.length == 0) {
             return textChat(prompt, chatId);
         } else {
