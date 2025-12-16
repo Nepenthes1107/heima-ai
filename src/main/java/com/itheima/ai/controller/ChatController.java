@@ -34,6 +34,7 @@ public class ChatController {
         //1.保存会话id
         chatHistoryRepository.save("chat", chatId);
         //2.请求模型
+        //gittest2
         if (files == null || files.length == 0) {
             return textChat(prompt, chatId);
         } else {
