@@ -36,6 +36,7 @@ public class ChatController {
         //2.请求模型
         //gittest2
         //hotfixtest
+        //hotfixtest2
         if (files == null || files.length == 0) {
             return textChat(prompt, chatId);
         } else {
